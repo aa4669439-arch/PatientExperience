@@ -725,7 +725,7 @@ function home(){
   <p>分享就醫感受，幫助我們改善服務。</p>
   <div class="byline"><span>${icon('clock')}約 5～10 分鐘</span><span>${icon('shield')}無須填寫姓名</span></div></div></section>
   <section aria-labelledby="chooseTitle"><h2 id="chooseTitle" class="choose">請選擇本次就醫類別</h2>
-  <div class="choicesHome">${Object.entries(FORMS).map(([k,v])=>`<button class="entry ${k}" data-start="${k}" aria-label="查看${v.name}問卷"><span aria-hidden="true" class="picture"></span><span class="entryCopy"><strong>${v.name}問卷</strong><span class="start">${icon('file')}查看問卷</span></span></button>`).join('')}</div></section>`);
+  <div class="choicesHome">${Object.entries(FORMS).map(([k,v])=>`<button class="entry ${k}" data-start="${k}" aria-label="填寫${v.name}問卷"><span aria-hidden="true" class="picture"></span><span class="entryCopy"><strong>${v.name}問卷</strong><span class="start">${icon('file')}填寫問卷</span></span></button>`).join('')}</div></section>`);
 }
 const counted=q=>q.id!=='date';
 const orderOf=q=>all().filter(counted).indexOf(q)+1;
